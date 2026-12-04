@@ -25,3 +25,17 @@ bitacora_citas.xlsx
 
 # Imágenes privadas
 uploads/
+
+# Evidencias fotográficas de clientes
+evidencias/
+
+# Contraseñas
+.streamlit/secrets.toml
+
+# Bases de datos
+*.db
+*.sqlite
+*.sqlite3
+
+# Bitácora administrativa
+bitacora_citas.xlsx

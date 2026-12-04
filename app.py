@@ -11,9 +11,16 @@ from citas.bitacora import exportar_bitacora
 from vision.clasificador_vehiculos import clasificar_vehiculo
 from evaluacion.dashboard import mostrar_evaluacion
 
-
-
 from pathlib import Path
+
+
+from seguridad.autenticacion import (
+    verificar_acceso,
+    cerrar_sesion
+)
+
+
+
 
 
 st.set_page_config(page_title="ELTER | Asistente inmobiliario", page_icon="🏡", layout="wide")
@@ -278,7 +285,17 @@ if seccion == "Chat con Elter":
     mostrar_chat()
 
 elif seccion == "Administración":
-    panel_administrativo()
+    if not verificar_acceso():
+        st.stop()
+    else:
+        st.title("Panel administrativo")
+        
+        panel_administrativo()
+
+    if st.sidebar.button("Cerrar sesión"):
+        cerrar_sesion()
+
+        
 
 elif seccion == "Evaluación":
     mostrar_evaluacion()
