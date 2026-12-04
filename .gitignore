@@ -1,0 +1,27 @@
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Archivos temporales
+__pycache__/
+*.pyc
+
+# Bases de datos locales
+*.db
+*.sqlite
+*.sqlite3
+
+# Bitácoras
+bitacora_citas.xlsx
+
+# Credenciales
+.env
+.streamlit/secrets.toml
+
+# Configuración local
+.vscode/
+.idea/
+
+# Imágenes privadas
+uploads/

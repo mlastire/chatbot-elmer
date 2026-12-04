@@ -1,0 +1,1 @@
+El modelo vehiculos.keras se genera al ejecutar python -m vision.entrenar_modelo

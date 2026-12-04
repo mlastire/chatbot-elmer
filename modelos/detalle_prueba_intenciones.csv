@@ -1,0 +1,47 @@
+﻿mensaje,intencion_real,prediccion_original,intencion_predicha,confianza,caracteristicas_original,correcto
+eso es todo,despedida,despedida,despedida,0.725407288798877,30,True
+puedo hablar con ventas,solicitar_agente,solicitar_contacto,solicitar_contacto,0.4903099340132928,76,False
+quiero cita,solicitar_agente,solicitar_agente,solicitar_agente,0.8291899073920455,38,True
+por donde estan lo predios,conocer_desarrollos,conocer_desarrollos,conocer_desarrollos,0.6008472571330078,73,True
+nos comunicamos despues,despedida,despedida,despedida,0.3238893079389508,66,True
+que dia de la semana descansan,consultar_horario,consultar_horario,consultar_horario,0.2735281878462583,68,True
+buenas noches,saludo,saludo,saludo,0.7581114565926951,45,True
+valor de terreno,consultar_precio,consultar_precio,consultar_precio,0.48107907391009386,54,True
+hasta que hora esta abierto,consultar_horario,consultar_horario,consultar_horario,0.6899451324752862,81,True
+saluditos,saludo,saludo,saludo,0.49991313086786243,23,True
+excelente gracias,despedida,despedida,despedida,0.7549018461427971,43,True
+hay vendedor disponible,solicitar_agente,solicitar_agente,consultar_m2,0.4868428177027204,81,False
+me pueden compartir un telefono,solicitar_contacto,solicitar_agente,solicitar_contacto,0.3203758727019135,95,True
+si quiero visitar el desarrollo,solicitar_agente,solicitar_agente,solicitar_agente,0.631865794184706,101,True
+area del lote,consultar_m2,consultar_m2,consultar_m2,0.5035465933134519,43,True
+que lotes tienen disponibles,conocer_desarrollos,conocer_desarrollos,conocer_desarrollos,0.48968630577680655,93,True
+donde est n sus oficinas,solicitar_contacto,solicitar_contacto,solicitar_contacto,0.4621629982099233,67,True
+no tengo mas dudas,despedida,despedida,despedida,0.5439260990657319,44,True
+donde estan ubicados los terrenitos,conocer_desarrollos,conocer_desarrollos,conocer_desarrollos,0.5454724344242118,102,True
+cuantos metros tiene,consultar_m2,consultar_m2,consultar_m2,0.7255538292226325,64,True
+cierran para comer,consultar_horario,consultar_horario,consultar_horario,0.5984934983593823,58,True
+Como reparo mi computadora,desconocida,desconocida,saludo,0.316870040090754,60,False
+quiero que me llamen,solicitar_agente,solicitar_agente,solicitar_agente,0.5283119760132994,48,True
+Por que la gallina cruzo el camino,desconocida,desconocida,desconocida,0.35715188014361576,60,True
+bonito dia,saludo,saludo,saludo,0.6464626235033134,30,True
+que es una interfaz,desconocida,desconocida,desconocida,0.5165559266453158,47,True
+cual es el costo de los terrenos,consultar_precio,consultar_precio,consultar_precio,0.27566822156797727,92,True
+me puede compartir precios,consultar_precio,consultar_precio,solicitar_agente,0.22273033429046185,74,False
+abren los domingos,consultar_horario,consultar_horario,consultar_horario,0.5981461345134854,52,True
+finito,despedida,despedida,despedida,0.22410192449985714,14,True
+que rango de precios manejan,consultar_precio,conocer_desarrollos,conocer_desarrollos,0.22672994113984057,75,False
+que dimensiones tiene el terreno,consultar_m2,consultar_m2,consultar_m2,0.6506189071127915,84,True
+cuantos m2,consultar_m2,consultar_precio,consultar_precio,0.3397633703412562,32,False
+muy buena noche,saludo,saludo,saludo,0.7667219455817954,51,True
+bonita noche,saludo,saludo,saludo,0.6924983346996241,42,True
+hay pagina web,solicitar_contacto,consultar_m2,saludo,0.17698318253963854,23,False
+en donde hay inmuebles,conocer_desarrollos,conocer_desarrollos,conocer_desarrollos,0.755800857669676,58,True
+en que ubicaciones tiene lotes,conocer_desarrollos,conocer_desarrollos,conocer_desarrollos,0.8324298774390404,96,True
+atienden sabado,consultar_horario,consultar_horario,consultar_horario,0.7825698442142187,42,True
+hola,saludo,saludo,saludo,0.4153468387197812,9,True
+como agendo una cita,solicitar_agente,solicitar_agente,solicitar_agente,0.6274539505684903,60,True
+que tan grandes son,consultar_m2,consultar_m2,consultar_m2,0.5375957795998348,55,True
+trabajan los sabados,consultar_horario,consultar_horario,consultar_horario,0.3234545573760327,50,True
+como puedo comunicarme con ustedes,solicitar_contacto,solicitar_contacto,solicitar_contacto,0.5162180981426703,86,True
+tienen celular,solicitar_contacto,solicitar_contacto,solicitar_contacto,0.677939608822677,49,True
+Hace frio,desconocida,solicitar_agente,despedida,0.20071288052303474,21,False

@@ -1,0 +1,227 @@
+﻿mensaje,intencion
+que ubicaciones hay,conocer_desarrollos
+en que fraccionamientos,conocer_desarrollos
+donde tiene terrenos,conocer_desarrollos
+que desarrollos inmobiliarios maneja,conocer_desarrollos
+en donde hay lotes,conocer_desarrollos
+por donde estan los terrenos,conocer_desarrollos
+donde estan ubicados los terrenitos,conocer_desarrollos
+por donde estan lo predios,conocer_desarrollos
+en donde se ubican,conocer_desarrollos
+que ubicaciones tiene,conocer_desarrollos
+en donde hay inmuebles,conocer_desarrollos
+por donde se encuentran los terrenos,conocer_desarrollos
+en donde mas hay lotes,conocer_desarrollos
+en donde tienen lotes,conocer_desarrollos
+en que ubicaciones tiene lotes,conocer_desarrollos
+que proyectos tienen disponibles,conocer_desarrollos
+que fraccionamientos manejan actualmente,conocer_desarrollos
+que desarrollos tienen en venta,conocer_desarrollos
+en que municipios tienen terrenos,conocer_desarrollos
+que opciones tienen cerca de la ciudad,conocer_desarrollos
+que lotes tienen disponibles,conocer_desarrollos
+que desarrollos recomiendan,conocer_desarrollos
+que ubicaciones estan disponibles,conocer_desarrollos
+en que‚ zonas venden terrenos,conocer_desarrollos
+que propiedades tienen,conocer_desarrollos
+cual es su horario,consultar_horario
+Esta abierto hoy,consultar_horario
+Esta abierto ahorita,consultar_horario
+Esta abierto ahora,consultar_horario
+cierran pronto,consultar_horario
+a que hora abren,consultar_horario
+atienden los fines,consultar_horario
+atienden fines de semana,consultar_horario
+atienden diario,consultar_horario
+atienden sabado,consultar_horario
+arienden domingo,consultar_horario
+que dia de la semana descansan,consultar_horario
+a que hora cierran,consultar_horario
+horario de atencion,consultar_horario
+trabajan los sabados,consultar_horario
+hasta que hora esta abierto,consultar_horario
+cierran para comer,consultar_horario
+regresan despues de comer,consultar_horario
+cual es el horario de oficina,consultar_horario
+abren maññana,consultar_horario
+atienden hoy,consultar_horario
+aun estan atendiendo,consultar_horario
+estan trabajando ahorita,consultar_horario
+que‚ horario tienen entre semana,consultar_horario
+abren los domingos,consultar_horario
+cuando puedo ir,consultar_horario
+que dias laboran,consultar_horario
+atienden en festivos,consultar_horario
+que fondo tiene el terreno,consultar_m2
+hay terrenos mas amplios,consultar_m2
+cuantos metros tiene,consultar_m2
+quiero conocer el tamaño,consultar_m2
+superficie del lote,consultar_m2
+medidas del terreno,consultar_m2
+cuantos m2,consultar_m2
+area del lote,consultar_m2
+metros cuadrados,consultar_m2
+de que tamaño son,consultar_m2
+de que superfiecie es,consultar_m2
+que tan grandes son,consultar_m2
+cuales son las medidas,consultar_m2
+cuanto miden,consultar_m2
+que dimensiones tiene el terreno,consultar_m2
+que superficie ofrecen,consultar_m2
+hay lotes grandes,consultar_m2
+tienen terrenos de 200 metros,consultar_m2
+que tamaños manejan,consultar_m2
+cual es el  metraje disponible,consultar_m2
+que medidas hay disponibles,consultar_m2
+que frente tiene el lote,consultar_m2
+la supericie disponible,consultar_m2
+los metros que tienen,consultar_m2
+el area del terreno es de?,consultar_m2
+cuanto cuesta el metro cuadrado,consultar_precio
+precio por metro,consultar_precio
+precio del terreno,consultar_precio
+valor de terreno,consultar_precio
+cuanto cuesta un terreno,consultar_precio
+precio en villas,consultar_precio
+precio en herradura,consultar_precio
+precio por m2,consultar_precio
+costo del lote,consultar_precio
+cuanto vale un lote,consultar_precio
+precio de terreno,consultar_precio
+precio de lote,consultar_precio
+cuanto cuesta un lote en ese desarrollo,consultar_precio
+me puede compartir precios,consultar_precio
+cual es el costo de los terrenos,consultar_precio
+que rango de precios manejan,consultar_precio
+hay terrenos economicos,consultar_precio
+precio de contado,consultar_precio
+precio financiado,consultar_precio
+cuanto tendria que invertir,consultar_precio
+cual es el valor del lote,consultar_precio
+que precio tienen actualmente,consultar_precio
+Hace frio,desconocida
+quiero comprar un tel‚fono,desconocida
+quien gano el partido,desconocida
+Como preparo una pizza,desconocida
+Necesito un boleto de tren,desconocida
+Recomiendame una pelicula,desconocida
+Como reparo mi computadora,desconocida
+Cual es la capital de Italia,desconocida
+quiero escuchar musica,desconocida
+Donde puedo comprar zapatos,desconocida
+Cual es la distancia al sol,desconocida
+que es python,desconocida
+Por que la gallina cruzo el camino,desconocida
+Cual es la inteligencia artificial general,desconocida
+que es una interfaz,desconocida
+Para que sirve javascript,desconocida
+Tienes un balance general,desconocida
+Para que sirve la tasa interna de retorno,desconocida
+Cual es la distancia a la luna,desconocida
+Para que sirve el algebra booleana,desconocida
+quien fue Carl Jung,desconocida
+gracias es todo,despedida
+bye,despedida
+hasta luego,despedida
+adios,despedida
+finalizar conversacion,despedida
+nos vemos,despedida
+eso es todo,despedida
+no tengo mas dudas,despedida
+finito,despedida
+terminar chat,despedida
+terminar,despedida
+cerrar cesion,despedida
+ya es todo,despedida
+no tengo m s preguntas,despedida
+muchas gracias,despedida
+eso seria todo gracias,despedida
+agradezco la informacion,despedida
+hasta pronto,despedida
+que tengas buen dia,despedida
+me quedo claro gracias,despedida
+excelente gracias,despedida
+nos comunicamos despues,despedida
+hola,saludo
+buen dia,saludo
+bonito dia,saludo
+bonita tarde,saludo
+bonita noche,saludo
+noches,saludo
+Hello,saludo
+Dias,saludo
+como va el dia,saludo
+como esta,saludo
+buenos dias,saludo
+buenas tardes,saludo
+buena tarde,saludo
+buenas noches,saludo
+buena noche,saludo
+que tal,saludo
+que onda,saludo
+que hongo,saludo
+Hi!,saludo
+Ki hubo,saludo
+holita,saludo
+Saludos,saludo
+saluditos,saludo
+que pasa,saludo
+un saludo,saludo
+muy buen dia,saludo
+muy buena tarde,saludo
+muy buena noche,saludo
+quiero agendar una visita,solicitar_agente
+como agendo una cita,solicitar_agente
+que tengo que hacer para una cita,solicitar_agente
+quiero conocer los terrenos,solicitar_agente
+quiero visitar,solicitar_agente
+agendar cita,solicitar_agente
+quiero cita,solicitar_agente
+quiero reservar dia,solicitar_agente
+quiero reservar cita,solicitar_agente
+si quiero visitar el desarrollo,solicitar_agente
+deseo conocer el fraccionamiento,solicitar_agente
+quiero llevar a mi familia a conocer el fraccionamiento,solicitar_agente
+para conocer un fraccionamiento,solicitar_agente
+y si quiero conocer el fraccionamiento,solicitar_agente
+quiero agendar cita,solicitar_agente
+hacer una cita,solicitar_agente
+quiero un asesor,solicitar_agente
+me pueden asignar asesor,solicitar_agente
+hay vendedor disponible,solicitar_agente
+hay algun asesor disponible,solicitar_agente
+para una cita,solicitar_agente
+quiero que me llamen,solicitar_agente
+necesito hablar con un asesor,solicitar_agente
+un ejecutivo puede contactarme,solicitar_agente
+quiero asesoria personalizada,solicitar_agente
+me interesa una visita guiada,solicitar_agente
+puedo hablar con ventas,solicitar_agente
+quiero atencion de un agente,solicitar_agente
+necesito un vendedor,solicitar_agente
+quiero informacion m s detallada,solicitar_agente
+pueden comunicarse conmigo,solicitar_agente
+telefono de contacto,solicitar_contacto
+quiero datos de contacto,solicitar_contacto
+a donde puedo marcar,solicitar_contacto
+numero de telefono,solicitar_contacto
+tiene celular,solicitar_contacto
+manejan correo electronico,solicitar_contacto
+algun correo,solicitar_contacto
+tienen mail,solicitar_contacto
+hay pagina web,solicitar_contacto
+tienen whats,solicitar_contacto
+Algun cel de contacto,solicitar_contacto
+tienen celular,solicitar_contacto
+manejan numero con whats,solicitar_contacto
+cual es el domicilio de oficina,solicitar_contacto
+me pueden compartir un telefono,solicitar_contacto
+como los contacto,solicitar_contacto
+donde est n ubicados,solicitar_contacto
+me proporcionan su direccion,solicitar_contacto
+tienen whatsapp,solicitar_contacto
+como puedo comunicarme con ustedes,solicitar_contacto
+que‚ correo tienen,solicitar_contacto
+donde est n sus oficinas,solicitar_contacto
+me dejan un numero de contacto,solicitar_contacto
+como puedo hablar con un asesor,solicitar_contacto

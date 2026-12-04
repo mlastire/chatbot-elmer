@@ -1,0 +1,45 @@
+mensaje,intencion
+hola,saludo
+buenos dias,saludo
+buenas tardes,saludo
+buenas noches,saludo
+que tal,saludo
+que onda,saludo
+hello,saludo
+a que hora abren,consultar_horario
+a que hora cierran,consultar_horario
+horario de atencion,consultar_horario
+trabajan los sabados,consultar_horario
+¿horario de oficina?,consultar_horario
+esta abierto ahorita,consultar_horario
+abren diario,consultar_horario
+tienen servicio,consultar_horario
+hasta que hora pueden atender,consultar_horario
+¿Que ubicaciones hay?,conocer_desarrollos
+¿En que fraccionamientos?,conocer_desarrollos
+En donde tiene terrenos,conocer_desarrollos
+¿que desarrollos inmobiliarios maneja?,conocer_desarrollos
+cuanto cuesta el metro cuadrado,consultar_precio
+precio por metro,consultar_precio
+precio del terreno,consultar_precio
+valor de terreno,consultar_precio
+cuanto cuesta un terreno,consultar_precio
+precio en villas,consultar_precio
+precio en herradura,consultar_precio
+precio por m2,consultar_precio
+costo del lote,consultar_precio
+cuanto vale un lote,consultar_precio
+algún número de telefono para contacto,solicitar_contacto
+quiero datos de contacto,solicitar_contacto
+a donde puedo marcar para atención personalizada,solicitar_contacto
+¿hay algún asesor disponible?,solicitar_agente
+quiero agendar una visita,solicitar_agente
+¿cómo agendo una cita?,solicitar_agente
+quiero conocer los terrenos,solicitar_agente
+gracias es todo,despedida
+hasta luego,despedida
+adios,despedida
+nos vemos,despedida
+eso es todo,despedida
+terminar,despedida
+chao,despedida
