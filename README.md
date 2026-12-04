@@ -1,4 +1,4 @@
-# CATY_INMOBILIARIO
+# ELMER_INMOBILIARIO
 
 Aplicación inicial de Caty con Streamlit, chatbot por reglas, registro de citas,
 clasificación de vehículos mediante TensorFlow/Keras y bitácora exportable a XLSX.
